@@ -23,5 +23,12 @@ pipeline {
                 echo 'Application test passed'
             }
         }
+
+        stage('Deploy') {
+            steps {
+                sh 'cp index.html /usr/share/nginx/html/index.html'
+                echo 'Application deployed successfully'
+            }
+        }
     }
 }
